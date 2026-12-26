@@ -2,6 +2,7 @@
 <ModMetaData>
   <name>Zero Path Cost</name>
   <author>Lilly</author>
+  <url>https://github.com/RimWorldLilly/Zero-Path-Cost-By-Lilly</url>
   <packageId>lilly.zeropathcost</packageId>
   <modIconPath>Lilly_64</modIconPath>
   <supportedVersions>
@@ -38,5 +39,5 @@ https://github.com/RimWorldLilly/Zero-Path-Cost-By-Lilly#readme
 
 Source code:
 https://github.com/RimWorldLilly/Zero-Path-Cost-By-Lilly</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.1.7</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.1.8</modVersion>
 </ModMetaData>

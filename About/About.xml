@@ -19,25 +19,24 @@
     <li>brrainz.harmony</li>
   </loadAfter>
   <description>[한국어]
-통행 가능한 모든 맵 칸의 경로 비용(Path Cost)을 0으로 설정하고, 지형 태그가 적용하는 이동 속도 보정도 중립화하는 RimWorld 1.7 모드입니다. 얼음·눈·습지처럼 지형 때문에 경로 탐색 비용이나 이동 속도에 불이익을 주는 상황을 제거합니다.
+통행 가능한 모든 맵 칸의 경로 비용을 0으로 만들고 지형 태그가 적용하는 이동 속도 보정도 중립화하는 RimWorld 1.7 모드입니다. 얼음·눈·습지 등 지형 때문에 발생하는 경로 비용과 이동 속도 불이익을 제거합니다.
 
-[주요 동작]
-• 통행 가능한 칸의 경로 비용을 0으로 처리합니다.
-• Terrain Tag 기반 이동 속도 계수를 중립화해 얼음, 눈, 습지 등의 지형 감속을 제거합니다.
-• 게임이 통행 불가로 판정한 칸은 계속 통과할 수 없습니다.
+[사용 방법]
+모드를 활성화하면 게임에서 자동으로 적용됩니다. 별도 건물, 명령 또는 모드 설정을 조작할 필요가 없습니다. 정착민은 평소처럼 이동과 작업을 지정하면 됩니다.
 
-[변경하지 않는 항목]
-Pawn 자체의 이동 속도, 건물, 작업 우선순위, 작업 긴급도 및 지형 태그 이외의 이동 계산 요소는 변경하지 않습니다. 모든 장애물을 통과하게 만드는 모드가 아니며, 통행 불가 셀이나 다른 이동 제한을 해제하지 않습니다.
-
-Harmony가 필요합니다.
+[적용 범위 및 제한]
+통행 가능한 칸에만 적용되며, 게임에서 통행 불가로 판정한 칸은 계속 통과할 수 없습니다. Pawn 자체의 이동 속도, 건물, 작업 우선순위, 작업 긴급도 및 지형 태그 이외의 이동 계산 요소는 변경하지 않습니다. Harmony가 필요합니다.
 
 [English]
-Sets path costs to zero on all passable map cells and neutralizes terrain-tag movement-speed modifiers, including slowdowns from ice, snow, and marsh. Impassable cells remain impassable. Pawn movement speed, buildings, job urgency, and other movement factors are not changed. Requires Harmony.
+Sets path costs to zero on passable map cells and neutralizes terrain-tag movement-speed modifiers, removing terrain penalties from ice, snow, marsh, and similar terrain.
 
-More details:
-https://github.com/RimWorldLilly/Zero-Path-Cost-By-Lilly#readme
+[How to use]
+Enable the mod in the Mods list. The change is applied automatically; no building, command, or Mod Settings action is required. Continue assigning movement and work orders as usual.
 
-Source code:
-https://github.com/RimWorldLilly/Zero-Path-Cost-By-Lilly</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.1.8</modVersion>
+[Scope and limitations]
+Only passable cells are affected. Cells the game considers impassable remain impassable. Pawn base movement speed, buildings, work priorities, job urgency, and movement factors unrelated to terrain tags are unchanged. Harmony is required.
+
+[설명서]
+https://github.com/RimWorldLilly/Zero-Path-Cost-By-Lilly#readme</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.1.11</modVersion>
 </ModMetaData>
